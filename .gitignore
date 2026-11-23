@@ -1,0 +1,12 @@
+# generated artifacts -- regenerate with: python certify.py checkpoint
+ckpt/
+certify_*.json
+solver_numbers.json
+results/
+
+# python
+__pycache__/
+*.py[cod]
+
+# jupyter
+.ipynb_checkpoints/
